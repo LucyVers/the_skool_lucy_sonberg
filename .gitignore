@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# DuckDB database files
+*.duckdb
+*.wal
+
+# Python
+.venv/
+__pycache__/
+
+# Vim
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
