@@ -29,7 +29,11 @@ The data shows *what* MYH decided, not *why*. The insights above are patterns to
 - **Table used:** sheet "Tabell 3", 1184 applications and 28 columns. The column headers are on row 7, so the data is read with `range = 'A7:AB1191'`.
 - **Decisions:** Avslag (rejected) 721, Beviljad (granted) 462, Återkallad (withdrawn) 1.
 
-**Run the project** (requires DuckDB):
+**Requirements:**
+- DuckDB v2.0.0 (the version used in this project). Install on macOS or Linux with `curl https://install.duckdb.org | sh`
+- The DuckDB `excel` extension is installed automatically by `sql/00_ingest.sql`
+
+**Run the project:**
 
 ```bash
 duckdb the_skool.duckdb < sql/00_ingest.sql
