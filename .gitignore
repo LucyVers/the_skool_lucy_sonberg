@@ -16,3 +16,6 @@ __pycache__/
 
 # macOS
 .DS_Store
+
+# Presentation source (only the PDF is submitted)
+*.pptx
